@@ -6,13 +6,13 @@
 
 ### Simple apps. Easy work.
 
-AI-powered titles, keywords, descriptions &amp; CSVs for **Adobe Stock + 9 other marketplaces** —<br/>
+AI-powered titles, keywords, descriptions & CSVs for **Adobe Stock + 9 other marketplaces** —<br/>
 built for microstock contributors who want accurate metadata, fast.
 
 <a href="https://barakah-labs.barakahlabs.workers.dev"><img src="https://img.shields.io/badge/Website-Barakah%20Labs-16A34A?style=for-the-badge" alt="Website" /></a>
 <a href="https://wa.me/8801910839467?text=Hello%20Barakah%20Labs%2C%20I%20want%20the%20Easy%20Metadata%20Generator%20free%20trial"><img src="https://img.shields.io/badge/WhatsApp-Start%20Free%20Trial-22C55E?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Start Free Trial on WhatsApp" /></a>
 
-<sub>Windows 10/11 • Current version: <strong>v7.3</strong> • 7-day free trial</sub>
+<sub>Windows 10/11 • Current version: <strong>v0.7.5.7</strong> • 7-day free trial</sub>
 
 <img src="https://barakah-labs.barakahlabs.workers.dev/assets/metadata.jpg" alt="Easy Metadata Generator — main screen" width="900" />
 
